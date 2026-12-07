@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: blue;
+            border-radius: 4px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 20px auto;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        .grid-box {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background-color: white;
+            border: 1px solid gray;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .card:hover {
+            background-color: lightblue;
+            border-color: darkblue;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-bottom: 25px;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: darkblue;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: lightgray;
+        }
+
+        .media-section {
+            background-color: white;
+            border: 1px solid gray;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .grid-box {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Department of Computer Science and Engineering</p>
+    </header>
+
+    <nav>
+        <a href="#profile">Profile</a>
+        <a href="#courses">Courses</a>
+        <a href="#notices">Notices</a>
+        <a href="#media">Campus media</a>
+    </nav>
+
+    <div class="container">
+
+        <h2 id="profile">Student overview</h2>
+        <div class="grid-box">
+            <div class="card">
+                <h3>Student Details</h3>
+                <p><b>Name:</b> Benny bobbili</p>
+                <p><b>Roll No:</b> 26000861</p>
+                <p><b>Branch:</b> B.Tech CSE</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p><b>Total classes:</b> 120</p>
+                <p><b>Attended:</b> 105</p>
+                <p><b>Percentage:</b> 87.5%</p>
+            </div>
+
+            <div class="card">
+                <h3>Academic status</h3>
+                <p><b>Semester:</b> 1st Year</p>
+                <p><b>CGPA:</b> 8.6</p>
+                <p><b>Status:</b> Active</p>
+            </div>
+        </div>
+
+        <h2 id="courses">Enrolled courses</h2>
+        <table>
+            <tr>
+                <th>Course Code</th>
+                <th>Subject Name</th>
+                <th>Faculty</th>
+                <th>Credits</th>
+            </tr>
+            <tr>
+                <td>CS101</td>
+                <td>Python programming</td>
+                <td>Prof. S. Rao</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>CS102</td>
+                <td>Web technologies</td>
+                <td>Prof. M. Devi</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>MA101</td>
+                <td>Engineering mathematics</td>
+                <td>Prof. K. Sharma</td>
+                <td>4</td>
+            </tr>
+        </table>
+
+        <h2 id="notices">Latest notices</h2>
+        <div class="grid-box">
+            <div class="card">
+                <h3>Mid-Term Exams</h3>
+                <p>Mid-1 examinations will start from 18th December</p>
+            </div>
+            <div class="card">
+                <h3>Lab Submission</h3>
+                <p>Submit web technologies lab records by friday</p>
+            </div>
+            <div class="card">
+                <h3>Holiday Notice</h3>
+                <p>College will remain closed on saturday</p>
+            </div>
+        </div>
+
+        <h2 id="media">Campus media</h2>
+        <div class="media-section">
+            <h3>Orientation video</h3>
+            <video width="350" controls>
+                <source src="campus.mp4" type="video/mp4">
+                Your browser does not support the video tag
+            </video>
+
+            <h3>Audio announcement</h3>
+            <audio controls>
+                <source src="sample-5s.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag
+            </audio>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Student Information portal | All rights reserved</p>
+    </footer>
+
+</body>
+</html>
