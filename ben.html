@@ -1,37 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Information portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
             margin: 0;
+            font-family: Arial, sans-serif;
             background-color: lightgray;
         }
 
-        header {
+        header, footer {
+            padding: 20px;
             background-color: darkblue;
             color: white;
             text-align: center;
-            padding: 20px;
         }
 
         nav {
+            padding: 10px;
             background-color: black;
             text-align: center;
-            padding: 10px;
         }
 
         nav a {
+            display: inline-block;
+            padding: 10px 15px;
             color: white;
             text-decoration: none;
-            padding: 10px 18px;
-            display: inline-block;
         }
 
         nav a:hover {
             background-color: blue;
-            border-radius: 4px;
+            border-radius: 5px;
         }
 
         .container {
@@ -50,28 +51,31 @@
             margin-bottom: 25px;
         }
 
-        .card {
+        .card, .media-section {
+            padding: 15px;
             background-color: white;
             border: 1px solid gray;
-            padding: 15px;
             border-radius: 5px;
         }
 
         .card:hover {
             background-color: lightblue;
-            border-color: darkblue;
+        }
+
+        .table-box {
+            margin-bottom: 25px;
+            overflow-x: auto;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
             background-color: white;
-            margin-bottom: 25px;
         }
 
         th, td {
-            border: 1px solid gray;
             padding: 10px;
+            border: 1px solid gray;
             text-align: left;
         }
 
@@ -84,23 +88,20 @@
             background-color: lightgray;
         }
 
-        .media-section {
-            background-color: white;
-            border: 1px solid gray;
-            padding: 15px;
-            border-radius: 5px;
-            margin-bottom: 25px;
-        }
-
-        footer {
-            background-color: darkblue;
-            color: white;
-            text-align: center;
-            padding: 12px;
-            margin-top: 20px;
+        video, audio {
+            max-width: 100%;
         }
 
         @media (max-width: 600px) {
+            .container {
+                width: 92%;
+            }
+
+            nav a {
+                display: block;
+                padding: 8px;
+            }
+
             .grid-box {
                 grid-template-columns: 1fr;
             }
@@ -118,98 +119,100 @@
         <a href="#profile">Profile</a>
         <a href="#courses">Courses</a>
         <a href="#notices">Notices</a>
-        <a href="#media">Campus media</a>
+        <a href="#media">Campus Media</a>
     </nav>
 
     <div class="container">
 
-        <h2 id="profile">Student overview</h2>
+        <h2 id="profile">Student Overview</h2>
         <div class="grid-box">
             <div class="card">
                 <h3>Student Details</h3>
-                <p><b>Name:</b> Benny bobbili</p>
-                <p><b>Roll No:</b> 26000861</p>
+                <p><b>Name:</b> Benny Myth</p>
+                <p><b>Roll No:</b> 26CSE014</p>
                 <p><b>Branch:</b> B.Tech CSE</p>
             </div>
 
             <div class="card">
                 <h3>Attendance</h3>
-                <p><b>Total classes:</b> 120</p>
+                <p><b>Total Classes:</b> 120</p>
                 <p><b>Attended:</b> 105</p>
                 <p><b>Percentage:</b> 87.5%</p>
             </div>
 
             <div class="card">
-                <h3>Academic status</h3>
+                <h3>Academic Status</h3>
                 <p><b>Semester:</b> 1st Year</p>
                 <p><b>CGPA:</b> 8.6</p>
                 <p><b>Status:</b> Active</p>
             </div>
         </div>
 
-        <h2 id="courses">Enrolled courses</h2>
-        <table>
-            <tr>
-                <th>Course Code</th>
-                <th>Subject Name</th>
-                <th>Faculty</th>
-                <th>Credits</th>
-            </tr>
-            <tr>
-                <td>CS101</td>
-                <td>Python programming</td>
-                <td>Prof. S. Rao</td>
-                <td>4</td>
-            </tr>
-            <tr>
-                <td>CS102</td>
-                <td>Web technologies</td>
-                <td>Prof. M. Devi</td>
-                <td>3</td>
-            </tr>
-            <tr>
-                <td>MA101</td>
-                <td>Engineering mathematics</td>
-                <td>Prof. K. Sharma</td>
-                <td>4</td>
-            </tr>
-        </table>
+        <h2 id="courses">Enrolled Courses</h2>
+        <div class="table-box">
+            <table>
+                <tr>
+                    <th>Course Code</th>
+                    <th>Subject Name</th>
+                    <th>Faculty</th>
+                    <th>Credits</th>
+                </tr>
+                <tr>
+                    <td>CS101</td>
+                    <td>Python Programming</td>
+                    <td>Prof. S. Rao</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>CS102</td>
+                    <td>Web Technologies</td>
+                    <td>Prof. M. Devi</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>MA101</td>
+                    <td>Engineering Mathematics</td>
+                    <td>Prof. K. Sharma</td>
+                    <td>4</td>
+                </tr>
+            </table>
+        </div>
 
-        <h2 id="notices">Latest notices</h2>
+        <h2 id="notices">Latest Notices</h2>
         <div class="grid-box">
             <div class="card">
                 <h3>Mid-Term Exams</h3>
-                <p>Mid-1 examinations will start from 18th December</p>
+                <p>Mid-1 examinations will start from 18th December.</p>
             </div>
             <div class="card">
                 <h3>Lab Submission</h3>
-                <p>Submit web technologies lab records by friday</p>
+                <p>Submit Web Technologies lab records by Friday.</p>
             </div>
             <div class="card">
                 <h3>Holiday Notice</h3>
-                <p>College will remain closed on saturday</p>
+                <p>College will remain closed on Saturday.</p>
             </div>
         </div>
 
-        <h2 id="media">Campus media</h2>
+        <h2 id="media">Campus Media</h2>
         <div class="media-section">
-            <h3>Orientation video</h3>
+            <h3>Orientation Video</h3>
             <video width="350" controls>
                 <source src="campus.mp4" type="video/mp4">
-                Your browser does not support the video tag
+                Your browser does not support the video tag.
             </video>
 
-            <h3>Audio announcement</h3>
+            <h3>Audio Announcement</h3>
             <audio controls>
-                <source src="sample-5s.mp3" type="audio/mpeg">
-                Your browser does not support the audio tag
+                <source src="notice.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
             </audio>
         </div>
 
     </div>
 
     <footer>
-        <p>&copy; 2026 Student Information portal | All rights reserved</p>
+        <p>&copy; 2026 Student Information Portal | All Rights Reserved</p>
     </footer>
 
 </body>
